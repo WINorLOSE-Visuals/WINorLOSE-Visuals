@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINorLOSE — визуальный мод для Minecraft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>Pulse Visuals</h1>
+            <p class="subtitle">Визуальные эффекты для PvP в Minecraft Fabric</p>
+            <a href="#pricing" class="btn">Выбрать тариф</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="features" class="container">
+            <h2>Что внутри</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Hit Particles</h3>
+                    <p>Частицы при попадании: золотые для обычных ударов, красные для критических.</p>
+                </div>
+                <div class="card">
+                    <h3>Target HUD</h3>
+                    <p>HP цели, уровень брони, ник и дистанция — всё на одном экране.</p>
+                </div>
+                <div class="card">
+                    <h3>Damage Numbers</h3>
+                    <p>Всплывающие цифры урона с цветовой кодировкой.</p>
+                </div>
+                <div class="card">
+                    <h3>Critical Effect</h3>
+                    <p>Отдельная анимация и подсветка критических ударов.</p>
+                </div>
+                <div class="card">
+                    <h3>Trajectory Prediction</h3>
+                    <p>Линия траектории стрел с учётом гравитации.</p>
+                </div>
+                <div class="card">
+                    <h3>Fabric 1.21.4</h3>
+                    <p>Работает на Fabric Loader 0.16.9+ и Java 21.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="container">
+            <h2>Тарифы</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>30 дней</h3>
+                    <p class="price">$2.39</p>
+                    <ul>
+                        <li>Все функции клиента</li>
+                        <li>Обновления на период подписки</li>
+                        <li>Стандартная поддержка</li>
+                    </ul>
+                </div>
+                <div class="price-card featured">
+                    <h3>90 дней</h3>
+                    <p class="price">$4.19</p>
+                    <ul>
+                        <li>Все функции клиента</li>
+                        <li>Обновления на период подписки</li>
+                        <li>Стандартная поддержка</li>
+                        <li>≈ $1.39/мес</li>
+                    </ul>
+                </div>
+                <div class="price-card">
+                    <h3>Навсегда</h3>
+                    <p class="price">$11.38</p>
+                    <ul>
+                        <li>Пожизненная лицензия</li>
+                        <li>Пожизненные обновления</li>
+                        <li>Приоритетная поддержка 24/7</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="container">
+            <h2>Частые вопросы</h2>
+            <details>
+                <summary>Как происходит покупка?</summary>
+                <p>Выберите тариф, оплатите удобным способом — лицензия автоматически привяжется к аккаунту.</p>
+            </details>
+            <details>
+                <summary>Когда активируется подписка?</summary>
+                <p>Сразу после подтверждения оплаты.</p>
+            </details>
+            <details>
+                <summary>Можно ли перенести лицензию на другой компьютер?</summary>
+                <p>Да, через сброс HWID.</p>
+            </details>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 WINorLOSE Visuals. Демо-страница для GitHub Pages.</p>
+        </div>
+    </footer>
+</body>
+</html>
